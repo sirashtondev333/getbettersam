@@ -19,20 +19,13 @@ body {
   display: flex;
   align-items: center;
   flex-direction: column;
-  /* background-image: url(/Images/paper);  */
-    background-image: url(/Images/flowers.jpg);
-  /* background-color: var(--paper); */
   background-color: aliceblue;
-  background-repeat: no-repeat;
-  background-size: cover; /*
-  color: var(--ink);
-  font-family: 'Inter', system-ui, sans-serif;
-  padding: 48px 20px; */
 }
 .lavender {
   background-image: url(/Images/flowers.jpg);
   background-repeat: no-repeat;
   background-size: cover;
+  background-position: center;
   min-height: 100vh;
   width: 100%;
 }
@@ -51,29 +44,33 @@ body {
 }
 
 p {
-  font-family: 'Google Sans';
+  font-family: 'Nunito', sans-serif;
 }
 
 .googlesans {
-  font-family: 'Google Sans';
+  font-family: 'Nunito', sans-serif;
   font-weight: 700;
-  font-size: 1.5rem;       
+  font-size: 1.5rem;
 }
 
-h1 { 
-  font-size: 5.5rem; 
+h1 {
+  font-size: 5.5rem;
+  font-family: 'Caveat', cursive;
 }
 
 h3 {
   font-size: 2rem;
+  font-family: 'Caveat', cursive;
 }
 
 h4 {
   font-size: 1.3rem;
+  font-family: 'Nunito', sans-serif;
 }
 
-.oswald { 
-    font-family: 'Google Sans';
+.oswald {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
 }
 
 .outline {
@@ -98,7 +95,7 @@ a {
 h1 {
     padding: 0px 40px;
     text-align: center;
-    font-family: 'Playpen Sans';
+    font-family: 'Caveat', cursive;
 }
 
 .lining {
@@ -248,22 +245,18 @@ h1 {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 24px;
+  columns: 3 220px;
+  column-gap: 16px;
   width: 100%;
-  align-items: start;
 }
 
-/* .wellwish-item {
-  padding: 8px 0;
-  animation: fade-in 0.3s ease;
-} */
 .wellwish-item {
   padding: 14px 16px;
   animation: fade-in 0.3s ease;
   background-color: rgba(255, 255, 255, 0.60);
   border-radius: 8px;
+  break-inside: avoid;
+  margin-bottom: 16px;
 }
 
 .wellwish-name {
@@ -305,16 +298,14 @@ h1 {
 
 /* FAQ */
 .faq {
-  background-color: white; 
-  margin-left: 10%;
-  margin-right: 10%;
-  padding: 0 10%;
-  padding-bottom: 1rem;
+  background-color: white;
+  margin: 0 10% 3rem;
+  padding: 0 10% 1rem;
   color: rgb(7, 92, 33);
   border: 6px;
   border-color: rgb(244, 192, 72);
   border-style: double;
-  /* text-align: left; */
+  border-radius: 16px;
 }
 
 .faq h3 {
@@ -377,4 +368,5 @@ details p {
   input[type="text"] { width: 100%; }
   .wellwish-error { font-size: 1.2rem; }
   .faq { margin-left: 0; margin-right: 0; padding: 0 5%; }
+  .wellwish-list { columns: 1; }
 }
