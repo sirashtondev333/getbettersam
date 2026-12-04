@@ -225,9 +225,6 @@ h1 {
 }
 
 
-.messages {
-  font: ;
-}
 
 .wellwishes h3 {
   text-align: center;
@@ -369,4 +366,11 @@ details p {
   .wellwish-error { font-size: 1.2rem; }
   .faq { margin-left: 0; margin-right: 0; padding: 0 5%; }
   .wellwish-list { columns: 1; }
+  .snail-img {
+    height: 4rem;
+    right: -1.5rem;
+  }
+  .snail-input-wrapper {
+    width: calc(100% - 2rem);
+  }
 }
