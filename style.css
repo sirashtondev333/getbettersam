@@ -54,7 +54,7 @@ p {
 }
 
 h1 {
-  font-size: 5.5rem;
+  font-size: 7rem;
   font-family: 'Caveat', cursive;
 }
 
@@ -366,6 +366,7 @@ details p {
   .wellwish-error { font-size: 1.2rem; }
   .faq { margin-left: 5%; margin-right: 5%; padding: 1.5rem 6% 1.5rem; }
   .wellwish-list { columns: 1; }
+  .lavender { background-position: 40% center; }
   .snail-img {
     height: 6rem;
     right: -2rem;
