@@ -93,7 +93,7 @@ a {
 
 
 h1 {
-    padding: 0px 40px;
+    padding: 2.5rem 40px 0;
     text-align: center;
     font-family: 'Caveat', cursive;
 }
@@ -131,8 +131,8 @@ h1 {
  .main label {
   display: block;
   text-align: center;
-  margin-bottom: 6px;
-  margin-top: 16px;
+  margin-bottom: 8px;
+  margin-top: 28px;
 }
 
 .main input,
@@ -156,9 +156,9 @@ h1 {
 
 .snail-img {
   position: absolute;
-  right: -5rem;
-  top: -7rem;
-  height: 14rem;
+  right: -2.5rem;
+  bottom: 0;
+  height: 8.2rem;
   width: auto;
 }
 
